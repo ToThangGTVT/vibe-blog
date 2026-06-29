@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Blog",
+  "description": "A blog that uses Google Docs and Sheets as a CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
